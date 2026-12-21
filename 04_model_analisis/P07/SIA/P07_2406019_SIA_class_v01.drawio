@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Diagram">
+    <mxGraphModel page="1" pageWidth="1250" pageHeight="570" grid="1" gridSize="10" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="P07 | Class Kandidat SIA" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#243749;fontSize=27;fontStyle=1;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="30" y="16" width="1190" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Wildan Sonhajul Mukarom / 2406019 / Rekonstruksi dari pesan P07" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#10675F;fontSize=16;fontStyle=0;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="30" y="58" width="1190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="" style="html=0;whiteSpace=wrap;fillColor=white;strokeColor=#456A97;fontColor=#243749;fontSize=16;fontStyle=0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="215" y="160" width="330" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Mahasiswa" style="html=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#456A97;fontColor=#243749;fontSize=19;fontStyle=1;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="215" y="160" width="330" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="+ tambah()&#10;+ ubah()&#10;+ hapus()" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#243749;fontSize=18;fontStyle=0;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="227" y="222" width="310" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="" style="html=0;whiteSpace=wrap;fillColor=white;strokeColor=#456A97;fontColor=#243749;fontSize=16;fontStyle=0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="615" y="160" width="330" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="Nilai Mata Kuliah" style="html=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#456A97;fontColor=#243749;fontSize=19;fontStyle=1;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="615" y="160" width="330" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="+ inputNilai()&#10;+ publikasikan()" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#243749;fontSize=18;fontStyle=0;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="627" y="222" width="310" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="Class kandidat hanya memuat tanggung jawab domain yang digunakan dalam P07.&#10;Atribut, tipe, relasi, dan package dirinci pada P08." style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#243749;fontSize=16;fontStyle=0;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="70" y="435" width="1110" height="65" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
