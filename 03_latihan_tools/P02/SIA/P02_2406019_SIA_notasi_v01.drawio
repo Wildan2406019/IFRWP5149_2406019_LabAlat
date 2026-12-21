@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Diagram">
+    <mxGraphModel page="1" pageWidth="1060" pageHeight="455" grid="1" gridSize="10" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="P02 | Latihan notasi use case SIA" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#243749;fontSize=27;fontStyle=1;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="30" y="16" width="1000" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Wildan Sonhajul Mukarom / 2406019 / Informatika A" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#10675F;fontSize=16;fontStyle=0;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="30" y="58" width="1000" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#456A97;fontColor=#243749;fontSize=16;fontStyle=0;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="180" y="115" width="700" height="265" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Sistem Informasi Akademik" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#243749;fontSize=16;fontStyle=1;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="190" y="125" width="680" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="Lihat Jadwal Kuliah" style="ellipse;html=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#456A97;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="222.5" y="202.0" width="265" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Kelola Jadwal Kuliah" style="ellipse;html=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#456A97;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="572.5" y="202.0" width="265" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="Mahasiswa" style="shape=umlActor;html=0;verticalLabelPosition=bottom;verticalAlign=top;strokeColor=#243749;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="55" y="170" width="60" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Admin Akademik" style="shape=umlActor;html=0;verticalLabelPosition=bottom;verticalAlign=top;strokeColor=#243749;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="945" y="170" width="60" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="" source="8" target="6" edge="1" parent="1" style="edgeStyle=none;html=0;strokeColor=#243749;strokeWidth=1.5;dashed=0;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="" source="9" target="7" edge="1" parent="1" style="edgeStyle=none;html=0;strokeColor=#243749;strokeWidth=1.5;dashed=0;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
