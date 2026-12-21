@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Diagram">
+    <mxGraphModel page="1" pageWidth="1640" pageHeight="780" grid="1" gridSize="10" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="P09 | Component Diagram LAB — Tahap 1" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#243749;fontSize=27;fontStyle=1;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="30" y="16" width="1580" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Wildan Sonhajul Mukarom / 2406019 / Informatika A" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#10675F;fontSize=16;fontStyle=0;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="30" y="58" width="1580" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="«component»&#10;Antarmuka Peminjaman" style="html=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#456A97;fontColor=#243749;fontSize=18;fontStyle=1;strokeWidth=1.4;shape=component;align=center;spacingRight=22;" vertex="1" parent="1">
+          <mxGeometry x="30" y="150" width="390" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Sumber: :Sistem Peminjaman" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#243749;fontSize=14;fontStyle=0;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="45" y="160" width="350" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="«component»&#10;Pengelola Peminjaman" style="html=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#456A97;fontColor=#243749;fontSize=18;fontStyle=1;strokeWidth=1.4;shape=component;align=center;spacingRight=22;" vertex="1" parent="1">
+          <mxGeometry x="620" y="150" width="390" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Package LabAlat: Peminjaman,&#10;Pengembalian" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#243749;fontSize=14;fontStyle=0;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="635" y="160" width="350" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="«component»&#10;Pengelola Peralatan" style="html=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#456A97;fontColor=#243749;fontSize=18;fontStyle=1;strokeWidth=1.4;shape=component;align=center;spacingRight=22;" vertex="1" parent="1">
+          <mxGeometry x="1210" y="150" width="390" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Package LabAlat: Peralatan" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#243749;fontSize=14;fontStyle=0;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="1225" y="160" width="350" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="Pembentukan tiga komponen sesuai sumber sequence P07 dan class P08.&#10;Bukti Pengajuan dan Laporan Peminjaman merupakan keluaran, bukan komponen." style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#243749;fontSize=16;fontStyle=0;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="35" y="655" width="1570" height="75" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
