@@ -1,262 +1,226 @@
+<?xml version='1.0' encoding='utf-8'?>
 <mxfile host="app.diagrams.net">
-  <diagram name="Halaman-1" id="lVK5g6_6pfrwiNdn_8bq">
-    <mxGraphModel dx="1792" dy="898" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+  <diagram name="Diagram">
+    <mxGraphModel page="1" pageWidth="1350" pageHeight="1100" background="#ffffff">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;sequenceDiagram\n    title LAB-UC06 — Proses Keputusan Peminjaman\n    actor Petugas as Petugas Laboratorium\n    participant Sistem as :Sistem Peminjaman\n    participant Pinjam as :Peminjaman\n\n    Petugas-&gt;&gt;+Sistem: Buka daftar pengajuan Menunggu Keputusan\n    Sistem-&gt;&gt;+Pinjam: Ambil pengajuan berstatus Menunggu Keputusan\n    Pinjam--&gt;&gt;-Sistem: Daftar pengajuan Menunggu Keputusan\n    Sistem--&gt;&gt;-Petugas: Tampilkan daftar pengajuan\n\n    Petugas-&gt;&gt;+Sistem: Pilih pengajuan yang akan diproses\n    Sistem-&gt;&gt;+Pinjam: Periksa pengajuan dan statusnya\n    Pinjam--&gt;&gt;-Sistem: Hasil pencarian dan status terkini\n\n    alt [pengajuan tidak ditemukan atau status sudah berubah]\n        Sistem--&gt;&gt;Petugas: Tampilkan pesan pengajuan tidak dapat diproses\n    else [pengajuan ditemukan dan status Menunggu Keputusan]\n        Sistem--&gt;&gt;Petugas: Tampilkan rincian pengajuan\n        Petugas-&gt;&gt;Sistem: Tetapkan keputusan Disetujui atau Ditolak\n        Sistem--&gt;&gt;Petugas: Tampilkan keputusan yang akan dikonfirmasi\n        Petugas-&gt;&gt;Sistem: Konfirmasi keputusan\n\n        alt [petugas menyetujui]\n            Sistem-&gt;&gt;+Pinjam: prosesKeputusan() — simpan persetujuan\n            Pinjam--&gt;&gt;-Sistem: Status pengajuan Disetujui\n        else [petugas menolak]\n            Sistem-&gt;&gt;+Pinjam: prosesKeputusan() — simpan penolakan\n            Pinjam--&gt;&gt;-Sistem: Status pengajuan Ditolak\n        end\n\n        Sistem--&gt;&gt;Petugas: Tampilkan konfirmasi dan status terbaru\n    end\n    deactivate Sistem&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="Rg03oOi_gWUHi3567rXW-1">
-          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
-            <mxGeometry as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="Petugas Laboratorium" mermaidId="n:Petugas" mermaidBaseStyle="html=1;shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};lifelineDashed=0;strokeWidth=2;rounded=1;absoluteArcSize=1;arcSize=12;lifelineColor=#28253D;fillColor=#FDF4FF;strokeColor=#E879F9;fontColor=#28253D;participant=seqActorStick;verticalAlign=bottom;align=center;spacingBottom=4;size=90;lifelineMirror=1;fontFamily=Recursive;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Petugas Laboratorium" id="Rg03oOi_gWUHi3567rXW-2">
-          <mxCell parent="Rg03oOi_gWUHi3567rXW-1" style="html=1;shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};lifelineDashed=0;strokeWidth=2;rounded=1;absoluteArcSize=1;arcSize=12;lifelineColor=#28253D;fillColor=#FDF4FF;strokeColor=#E879F9;fontColor=#28253D;participant=seqActorStick;verticalAlign=bottom;align=center;spacingBottom=4;size=90;lifelineMirror=1;fontFamily=Recursive;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
-            <mxGeometry height="1197" width="180" x="30" y="30" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label=":Sistem Peminjaman" mermaidId="n:Sistem" mermaidBaseStyle="html=1;shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};lifelineDashed=0;strokeWidth=2;rounded=1;absoluteArcSize=1;arcSize=12;lifelineColor=#28253D;fillColor=#F0FDFA;strokeColor=#2DD4BF;fontColor=#28253D;size=73;lifelineMirror=1;fontFamily=Recursive;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue=":Sistem Peminjaman" id="Rg03oOi_gWUHi3567rXW-3">
-          <mxCell parent="Rg03oOi_gWUHi3567rXW-1" style="html=1;shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};lifelineDashed=0;strokeWidth=2;rounded=1;absoluteArcSize=1;arcSize=12;lifelineColor=#28253D;fillColor=#F0FDFA;strokeColor=#2DD4BF;fontColor=#28253D;size=73;lifelineMirror=1;fontFamily=Recursive;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
-            <mxGeometry height="1180" width="165" x="479" y="30" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <mxCell id="Rg03oOi_gWUHi3567rXW-4" parent="Rg03oOi_gWUHi3567rXW-3" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#F0FDFA;strokeColor=#2DD4BF;fontColor=#28253D;fontFamily=Recursive;fontSize=16;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="" vertex="1">
-          <mxGeometry height="138" width="10" x="78" y="119" as="geometry" />
+        <mxCell id="2" value="P07 | LAB-UC06 — Proses Keputusan Peminjaman" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=26;fontStyle=1;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="30" y="14" width="1290" height="35" as="geometry" />
         </mxCell>
-        <mxCell id="Rg03oOi_gWUHi3567rXW-5" parent="Rg03oOi_gWUHi3567rXW-3" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#F0FDFA;strokeColor=#2DD4BF;fontColor=#28253D;fontFamily=Recursive;fontSize=16;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="" vertex="1">
-          <mxGeometry height="774" width="10" x="78" y="303" as="geometry" />
+        <mxCell id="3" value="Wildan Sonhajul Mukarom | 2406019 | Informatika A" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="30" y="50" width="1290" height="28" as="geometry" />
         </mxCell>
-        <UserObject label=":Peminjaman" mermaidId="n:Pinjam" mermaidBaseStyle="html=1;shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};lifelineDashed=0;strokeWidth=2;rounded=1;absoluteArcSize=1;arcSize=12;lifelineColor=#28253D;fillColor=#FFF7ED;strokeColor=#FB923C;fontColor=#28253D;size=73;lifelineMirror=1;fontFamily=Recursive;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue=":Peminjaman" id="Rg03oOi_gWUHi3567rXW-6">
-          <mxCell parent="Rg03oOi_gWUHi3567rXW-1" style="html=1;shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};lifelineDashed=0;strokeWidth=2;rounded=1;absoluteArcSize=1;arcSize=12;lifelineColor=#28253D;fillColor=#FFF7ED;strokeColor=#FB923C;fontColor=#28253D;size=73;lifelineMirror=1;fontFamily=Recursive;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
-            <mxGeometry height="1180" width="150" x="924" y="30" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <mxCell id="Rg03oOi_gWUHi3567rXW-7" parent="Rg03oOi_gWUHi3567rXW-6" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFF7ED;strokeColor=#FB923C;fontColor=#28253D;fontFamily=Recursive;fontSize=16;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="" vertex="1">
-          <mxGeometry height="46" width="10" x="70" y="165" as="geometry" />
+        <mxCell id="4" value="" style="shape=umlActor;html=0;strokeColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="101.0" y="88" width="38" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="Rg03oOi_gWUHi3567rXW-8" parent="Rg03oOi_gWUHi3567rXW-6" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFF7ED;strokeColor=#FB923C;fontColor=#28253D;fontFamily=Recursive;fontSize=16;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="" vertex="1">
-          <mxGeometry height="46" width="10" x="70" y="349" as="geometry" />
+        <mxCell id="5" value="Petugas Laboratorium" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="11.0" y="136" width="218" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="Rg03oOi_gWUHi3567rXW-9" parent="Rg03oOi_gWUHi3567rXW-6" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFF7ED;strokeColor=#FB923C;fontColor=#28253D;fontFamily=Recursive;fontSize=16;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="" vertex="1">
-          <mxGeometry height="46" width="10" x="70" y="838" as="geometry" />
+        <mxCell id="6" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=1;endArrow=none;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120.0" y="160" as="sourcePoint" />
+            <mxPoint x="120.0" y="1045" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="Rg03oOi_gWUHi3567rXW-10" parent="Rg03oOi_gWUHi3567rXW-6" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFF7ED;strokeColor=#FB923C;fontColor=#28253D;fontFamily=Recursive;fontSize=16;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="" vertex="1">
-          <mxGeometry height="46" width="10" x="70" y="975" as="geometry" />
+        <mxCell id="7" value=":Sistem Peminjaman" style="html=0;whiteSpace=wrap;fillColor=#e7f0fb;strokeColor=#40658e;fontSize=15;fontStyle=1;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="566.0" y="98" width="218" height="46" as="geometry" />
         </mxCell>
-        <UserObject label="alt" mermaidId="n:f0" mermaidBaseStyle="html=1;shape=umlFrame;dashed=1;fixDash=1;dashPattern=2 2;strokeWidth=2;pointerEvents=0;dropTarget=0;fillColor=#ffffff;strokeColor=#28253D;fontSize=16;align=center;verticalAlign=middle;fontFamily=Recursive;fontColor=#28253D;height=35;width=50;" mermaidBaseValue="alt" id="Rg03oOi_gWUHi3567rXW-11">
-          <mxCell parent="Rg03oOi_gWUHi3567rXW-1" style="html=1;shape=umlFrame;dashed=1;fixDash=1;dashPattern=2 2;strokeWidth=2;pointerEvents=0;dropTarget=0;fillColor=#ffffff;strokeColor=#28253D;fontSize=16;align=center;verticalAlign=middle;fontFamily=Recursive;fontColor=#28253D;height=35;width=50;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
-            <mxGeometry height="682" width="909" x="110" y="435" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <mxCell id="Rg03oOi_gWUHi3567rXW-12" parent="Rg03oOi_gWUHi3567rXW-11" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="[[pengajuan tidak ditemukan atau status sudah&#xa;berubah]]" vertex="1">
-          <mxGeometry height="32" width="855" x="54" y="2" as="geometry" />
+        <mxCell id="8" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=1;endArrow=none;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675.0" y="144" as="sourcePoint" />
+            <mxPoint x="675.0" y="1045" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="Rg03oOi_gWUHi3567rXW-13" parent="Rg03oOi_gWUHi3567rXW-11" style="shape=line;dashed=1;fixDash=1;dashPattern=2 2;strokeColor=#28253D;" vertex="1">
-          <mxGeometry height="1" width="909" y="112" as="geometry" />
+        <mxCell id="9" value=":Peminjaman" style="html=0;whiteSpace=wrap;fillColor=#e7f0fb;strokeColor=#40658e;fontSize=15;fontStyle=1;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="1121.0" y="98" width="218" height="46" as="geometry" />
         </mxCell>
-        <mxCell id="Rg03oOi_gWUHi3567rXW-14" parent="Rg03oOi_gWUHi3567rXW-11" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="[[pengajuan ditemukan dan status Menunggu&#xa;Keputusan]]" vertex="1">
-          <mxGeometry height="32" width="909" y="114" as="geometry" />
+        <mxCell id="10" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=1;endArrow=none;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1230.0" y="144" as="sourcePoint" />
+            <mxPoint x="1230.0" y="1045" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
-        <UserObject label="alt" mermaidId="n:f1" mermaidBaseStyle="html=1;shape=umlFrame;dashed=1;fixDash=1;dashPattern=2 2;strokeWidth=2;pointerEvents=0;dropTarget=0;fillColor=#ffffff;strokeColor=#28253D;fontSize=16;align=center;verticalAlign=middle;fontFamily=Recursive;fontColor=#28253D;height=35;width=50;" mermaidBaseValue="alt" id="Rg03oOi_gWUHi3567rXW-15">
-          <mxCell parent="Rg03oOi_gWUHi3567rXW-1" style="html=1;shape=umlFrame;dashed=1;fixDash=1;dashPattern=2 2;strokeWidth=2;pointerEvents=0;dropTarget=0;fillColor=#ffffff;strokeColor=#28253D;fontSize=16;align=center;verticalAlign=middle;fontFamily=Recursive;fontColor=#28253D;height=35;width=50;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
-            <mxGeometry height="274" width="458" x="552" y="787" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <mxCell id="Rg03oOi_gWUHi3567rXW-16" parent="Rg03oOi_gWUHi3567rXW-15" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="[[petugas menyetujui]]" vertex="1">
-          <mxGeometry height="16" width="404" x="54" y="2" as="geometry" />
+        <mxCell id="11" value="" style="html=0;whiteSpace=wrap;fillColor=white;strokeColor=#40658e;fontSize=16;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="670.0" y="195" width="10" height="751" as="geometry" />
         </mxCell>
-        <mxCell id="Rg03oOi_gWUHi3567rXW-17" parent="Rg03oOi_gWUHi3567rXW-15" style="shape=line;dashed=1;fixDash=1;dashPattern=2 2;strokeColor=#28253D;" vertex="1">
-          <mxGeometry height="1" width="458" y="142" as="geometry" />
+        <mxCell id="12" value="" style="html=0;whiteSpace=wrap;fillColor=white;strokeColor=#40658e;fontSize=16;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="1225.0" y="245" width="10" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="Rg03oOi_gWUHi3567rXW-18" parent="Rg03oOi_gWUHi3567rXW-15" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="[[petugas menolak]]" vertex="1">
-          <mxGeometry height="16" width="458" y="144" as="geometry" />
+        <mxCell id="13" value="" style="html=0;whiteSpace=wrap;fillColor=white;strokeColor=#40658e;fontSize=16;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="1225.0" y="435" width="10" height="45" as="geometry" />
         </mxCell>
-        <UserObject label="Buka daftar pengajuan Menunggu Keputusan" mermaidId="e:Petugas-&gt;Sistem#0" mermaidBaseStyle="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="Buka daftar pengajuan Menunggu Keputusan" id="Rg03oOi_gWUHi3567rXW-19">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-2" style="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-4">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="338" y="149" />
-              </Array>
-              <mxPoint x="120" y="149" as="sourcePoint" />
-              <mxPoint x="557" y="149" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Ambil pengajuan berstatus Menunggu Keputusan" mermaidId="e:Sistem-&gt;Pinjam#0" mermaidBaseStyle="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="Ambil pengajuan berstatus Menunggu Keputusan" id="Rg03oOi_gWUHi3567rXW-20">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-4" style="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-7">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="780" y="195" />
-              </Array>
-              <mxPoint x="567" y="195" as="sourcePoint" />
-              <mxPoint x="994" y="195" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Daftar pengajuan Menunggu Keputusan" mermaidId="e:Pinjam-&gt;Sistem#0" mermaidBaseStyle="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="Daftar pengajuan Menunggu Keputusan" id="Rg03oOi_gWUHi3567rXW-21">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-7" style="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-4">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="780" y="241" />
-              </Array>
-              <mxPoint x="994" y="241" as="sourcePoint" />
-              <mxPoint x="567" y="241" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Tampilkan daftar pengajuan" mermaidId="e:Sistem-&gt;Petugas#0" mermaidBaseStyle="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="Tampilkan daftar pengajuan" id="Rg03oOi_gWUHi3567rXW-22">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-4" style="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-2">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="338" y="287" />
-              </Array>
-              <mxPoint x="557" y="287" as="sourcePoint" />
-              <mxPoint x="120" y="287" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Pilih pengajuan yang akan diproses" mermaidId="e:Petugas-&gt;Sistem#1" mermaidBaseStyle="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="Pilih pengajuan yang akan diproses" id="Rg03oOi_gWUHi3567rXW-23">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-2" style="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-5">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="338" y="333" />
-              </Array>
-              <mxPoint x="120" y="333" as="sourcePoint" />
-              <mxPoint x="557" y="333" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Periksa pengajuan dan statusnya" mermaidId="e:Sistem-&gt;Pinjam#1" mermaidBaseStyle="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="Periksa pengajuan dan statusnya" id="Rg03oOi_gWUHi3567rXW-24">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-5" style="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-8">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="780" y="379" />
-              </Array>
-              <mxPoint x="567" y="379" as="sourcePoint" />
-              <mxPoint x="994" y="379" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Hasil pencarian dan status terkini" mermaidId="e:Pinjam-&gt;Sistem#1" mermaidBaseStyle="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="Hasil pencarian dan status terkini" id="Rg03oOi_gWUHi3567rXW-25">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-8" style="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-5">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="780" y="425" />
-              </Array>
-              <mxPoint x="994" y="425" as="sourcePoint" />
-              <mxPoint x="567" y="425" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Tampilkan pesan pengajuan tidak dapat diproses" mermaidId="e:Sistem-&gt;Petugas#1" mermaidBaseStyle="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="Tampilkan pesan pengajuan tidak dapat diproses" id="Rg03oOi_gWUHi3567rXW-26">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-5" style="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-2">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="338" y="532" />
-              </Array>
-              <mxPoint x="557" y="532" as="sourcePoint" />
-              <mxPoint x="120" y="532" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Tampilkan rincian pengajuan" mermaidId="e:Sistem-&gt;Petugas#2" mermaidBaseStyle="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="Tampilkan rincian pengajuan" id="Rg03oOi_gWUHi3567rXW-27">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-5" style="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-2">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="338" y="639" />
-              </Array>
-              <mxPoint x="557" y="639" as="sourcePoint" />
-              <mxPoint x="120" y="639" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Tetapkan keputusan Disetujui atau Ditolak" mermaidId="e:Petugas-&gt;Sistem#2" mermaidBaseStyle="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="Tetapkan keputusan Disetujui atau Ditolak" id="Rg03oOi_gWUHi3567rXW-28">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-2" style="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-5">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="338" y="685" />
-              </Array>
-              <mxPoint x="120" y="685" as="sourcePoint" />
-              <mxPoint x="557" y="685" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Tampilkan keputusan yang akan dikonfirmasi" mermaidId="e:Sistem-&gt;Petugas#3" mermaidBaseStyle="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="Tampilkan keputusan yang akan dikonfirmasi" id="Rg03oOi_gWUHi3567rXW-29">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-5" style="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-2">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="338" y="731" />
-              </Array>
-              <mxPoint x="557" y="731" as="sourcePoint" />
-              <mxPoint x="120" y="731" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Konfirmasi keputusan" mermaidId="e:Petugas-&gt;Sistem#3" mermaidBaseStyle="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="Konfirmasi keputusan" id="Rg03oOi_gWUHi3567rXW-30">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-2" style="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-5">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="338" y="777" />
-              </Array>
-              <mxPoint x="120" y="777" as="sourcePoint" />
-              <mxPoint x="557" y="777" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="prosesKeputusan() — simpan persetujuan" mermaidId="e:Sistem-&gt;Pinjam#2" mermaidBaseStyle="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="prosesKeputusan() — simpan persetujuan" id="Rg03oOi_gWUHi3567rXW-31">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-5" style="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-9">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="780" y="868" />
-              </Array>
-              <mxPoint x="567" y="868" as="sourcePoint" />
-              <mxPoint x="994" y="868" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Status pengajuan Disetujui" mermaidId="e:Pinjam-&gt;Sistem#2" mermaidBaseStyle="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="Status pengajuan Disetujui" id="Rg03oOi_gWUHi3567rXW-32">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-9" style="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-5">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="780" y="914" />
-              </Array>
-              <mxPoint x="994" y="914" as="sourcePoint" />
-              <mxPoint x="567" y="914" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="prosesKeputusan() — simpan penolakan" mermaidId="e:Sistem-&gt;Pinjam#3" mermaidBaseStyle="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="prosesKeputusan() — simpan penolakan" id="Rg03oOi_gWUHi3567rXW-33">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-5" style="endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-10">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="780" y="1005" />
-              </Array>
-              <mxPoint x="567" y="1005" as="sourcePoint" />
-              <mxPoint x="994" y="1005" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Status pengajuan Ditolak" mermaidId="e:Pinjam-&gt;Sistem#3" mermaidBaseStyle="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="Status pengajuan Ditolak" id="Rg03oOi_gWUHi3567rXW-34">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-10" style="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-5">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="780" y="1051" />
-              </Array>
-              <mxPoint x="994" y="1051" as="sourcePoint" />
-              <mxPoint x="567" y="1051" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Tampilkan konfirmasi dan status terbaru" mermaidId="e:Sistem-&gt;Petugas#4" mermaidBaseStyle="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;" mermaidBaseValue="Tampilkan konfirmasi dan status terbaru" id="Rg03oOi_gWUHi3567rXW-35">
-          <mxCell edge="1" parent="Rg03oOi_gWUHi3567rXW-1" source="Rg03oOi_gWUHi3567rXW-5" style="dashed=1;fixDash=1;dashPattern=3 3;endArrow=block;endSize=9;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;fontSize=16;labelBackgroundColor=none;strokeWidth=1.5;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="Rg03oOi_gWUHi3567rXW-2">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="338" y="1107" />
-              </Array>
-              <mxPoint x="557" y="1107" as="sourcePoint" />
-              <mxPoint x="120" y="1107" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
+        <mxCell id="14" value="" style="html=0;whiteSpace=wrap;fillColor=white;strokeColor=#40658e;fontSize=16;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="1225.0" y="730" width="10" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="" style="html=0;whiteSpace=wrap;fillColor=white;strokeColor=#40658e;fontSize=16;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="1225.0" y="890" width="10" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=0;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120.0" y="195" as="sourcePoint" />
+            <mxPoint x="675.0" y="195" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="17" value="1. Buka daftar pengajuan Menunggu Keputusan" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="125.0" y="159" width="545.0" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=0;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675.0" y="245" as="sourcePoint" />
+            <mxPoint x="1230.0" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="19" value="Ambil daftar pengajuan Menunggu Keputusan" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="680.0" y="209" width="545.0" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1230.0" y="290" as="sourcePoint" />
+            <mxPoint x="675.0" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" value="Daftar pengajuan" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="680.0" y="254" width="545.0" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675.0" y="335" as="sourcePoint" />
+            <mxPoint x="120.0" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="23" value="2. Tampilkan daftar pengajuan" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="125.0" y="299" width="545.0" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="24" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=0;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120.0" y="385" as="sourcePoint" />
+            <mxPoint x="675.0" y="385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="25" value="3. Pilih pengajuan" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="125.0" y="349" width="545.0" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="26" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=0;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675.0" y="435" as="sourcePoint" />
+            <mxPoint x="1230.0" y="435" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="27" value="Periksa pengajuan dan statusnya" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="680.0" y="399" width="545.0" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="28" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1230.0" y="480" as="sourcePoint" />
+            <mxPoint x="675.0" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="29" value="Hasil pencarian dan status terkini" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="680.0" y="444" width="545.0" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="30" value="" style="html=0;whiteSpace=wrap;fillColor=none;strokeColor=#40658e;fontSize=16;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="30" y="510" width="1290" height="510" as="geometry" />
+        </mxCell>
+        <mxCell id="31" value="alt" style="html=0;whiteSpace=wrap;fillColor=#edf2f8;strokeColor=#40658e;fontSize=13;fontStyle=1;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="30" y="510" width="58" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="32" value="[pengajuan tidak ditemukan atau status sudah berubah]" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="100" y="510" width="1214" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="33" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675.0" y="575" as="sourcePoint" />
+            <mxPoint x="120.0" y="575" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="34" value="8. Tampilkan pengajuan tidak dapat diproses" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="125.0" y="539" width="545.0" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="35" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=1;endArrow=none;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="595" as="sourcePoint" />
+            <mxPoint x="1320" y="595" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="36" value="[pengajuan ditemukan dan status Menunggu Keputusan]" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="38" y="599" width="1270" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="37" value="" style="html=0;whiteSpace=wrap;fillColor=none;strokeColor=#40658e;fontSize=16;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="45" y="635" width="1260" height="365" as="geometry" />
+        </mxCell>
+        <mxCell id="38" value="alt" style="html=0;whiteSpace=wrap;fillColor=#edf2f8;strokeColor=#40658e;fontSize=13;fontStyle=1;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="45" y="635" width="58" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="39" value="[petugas menyetujui]" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="115" y="635" width="1184" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="40" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=0;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120.0" y="695" as="sourcePoint" />
+            <mxPoint x="675.0" y="695" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="41" value="3. Tetapkan persetujuan" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="125.0" y="659" width="545.0" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="42" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=0;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675.0" y="730" as="sourcePoint" />
+            <mxPoint x="1230.0" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="43" value="4. prosesKeputusan() — Disetujui" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="680.0" y="694" width="545.0" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="44" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675.0" y="764" as="sourcePoint" />
+            <mxPoint x="120.0" y="764" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="45" value="Tampilkan konfirmasi persetujuan" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="125.0" y="728" width="545.0" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="46" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=1;endArrow=none;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="45" y="775" as="sourcePoint" />
+            <mxPoint x="1305" y="775" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="47" value="[petugas menolak]" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="53" y="779" width="1240" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="48" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=0;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120.0" y="845" as="sourcePoint" />
+            <mxPoint x="675.0" y="845" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="49" value="5. Tetapkan penolakan" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="125.0" y="809" width="545.0" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="50" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=0;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675.0" y="890" as="sourcePoint" />
+            <mxPoint x="1230.0" y="890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="51" value="6. prosesKeputusan() — Ditolak" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="680.0" y="854" width="545.0" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="52" value="" style="edgeStyle=none;html=0;strokeColor=#26374a;strokeWidth=1.5;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675.0" y="946" as="sourcePoint" />
+            <mxPoint x="120.0" y="946" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="53" value="Tampilkan konfirmasi penolakan" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="125.0" y="910" width="545.0" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="54" value="Catatan: hasil “Disetujui” sesuai P05/P07; enum P08 belum memuat nilai ini. Lihat logbook." style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=13;fontStyle=0;fontColor=#26374a;" vertex="1" parent="1">
+          <mxGeometry x="35" y="1030" width="1280" height="24" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
