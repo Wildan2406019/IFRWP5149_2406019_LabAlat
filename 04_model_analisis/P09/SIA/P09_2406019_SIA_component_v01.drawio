@@ -1,0 +1,252 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="SIA-P09" name="SIA">
+    <mxGraphModel page="1" pageWidth="1500" pageHeight="760" grid="1" gridSize="10" guides="1" connect="1" arrows="1" fold="1" pageScale="1" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" value="Component Diagram — Sistem Informasi Akademik" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=31;fontStyle=1;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="24" width="1420" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="identity" value="P09  /  Wildan Sonhajul Mukarom  /  2406019  /  Informatika A" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#10675F;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="71" width="1420" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ui" value="" style="rounded=0;html=0;fillColor=#E7F5F1;strokeColor=#587387;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="182" width="320" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="ui-st" value="«component»" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="ui">
+          <mxGeometry x="12" y="12" width="260" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="ui-title" value="Antarmuka Hasil Studi" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontStyle=1;fontColor=#19344C;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="ui">
+          <mxGeometry x="10" y="36" width="265" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ui-icon" value="" style="rounded=0;html=0;fillColor=#FFFFFF;strokeColor=#19344C;strokeWidth=1.6;" vertex="1" parent="ui">
+          <mxGeometry x="278" y="17" width="25" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="ui-tab1" value="" style="rounded=0;html=0;fillColor=#FFFFFF;strokeColor=#19344C;strokeWidth=1.5;" vertex="1" parent="ui">
+          <mxGeometry x="272" y="23" width="12" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="ui-tab2" value="" style="rounded=0;html=0;fillColor=#FFFFFF;strokeColor=#19344C;strokeWidth=1.5;" vertex="1" parent="ui">
+          <mxGeometry x="272" y="35" width="12" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="ui-line" value="" style="rounded=0;html=0;fillColor=#587387;strokeColor=none;strokeWidth=0;" vertex="1" parent="ui">
+          <mxGeometry x="0" y="72" width="320" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ui-r0" value="Sumber: Sequence P07" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="ui">
+          <mxGeometry x="16" y="82" width="290" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ui-r1" value=":Sistem Hasil Studi" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="ui">
+          <mxGeometry x="16" y="107" width="290" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ui-r2" value="Membutuhkan:" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="ui">
+          <mxGeometry x="16" y="132" width="290" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ui-r3" value="Layanan Nilai" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="ui">
+          <mxGeometry x="16" y="157" width="290" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ui-r4" value="Layanan Mahasiswa" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="ui">
+          <mxGeometry x="16" y="182" width="290" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="nilai" value="" style="rounded=0;html=0;fillColor=#E7F5F1;strokeColor=#587387;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="680" y="182" width="340" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="nilai-st" value="«component»" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="nilai">
+          <mxGeometry x="12" y="12" width="280" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="nilai-title" value="Pengelola Nilai" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontStyle=1;fontColor=#19344C;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="nilai">
+          <mxGeometry x="10" y="36" width="285" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="nilai-icon" value="" style="rounded=0;html=0;fillColor=#FFFFFF;strokeColor=#19344C;strokeWidth=1.6;" vertex="1" parent="nilai">
+          <mxGeometry x="298" y="17" width="25" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="nilai-tab1" value="" style="rounded=0;html=0;fillColor=#FFFFFF;strokeColor=#19344C;strokeWidth=1.5;" vertex="1" parent="nilai">
+          <mxGeometry x="292" y="23" width="12" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="nilai-tab2" value="" style="rounded=0;html=0;fillColor=#FFFFFF;strokeColor=#19344C;strokeWidth=1.5;" vertex="1" parent="nilai">
+          <mxGeometry x="292" y="35" width="12" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="nilai-line" value="" style="rounded=0;html=0;fillColor=#587387;strokeColor=none;strokeWidth=0;" vertex="1" parent="nilai">
+          <mxGeometry x="0" y="72" width="340" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nilai-r0" value="Isi: Nilai Mata Kuliah" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="nilai">
+          <mxGeometry x="16" y="82" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="nilai-r1" value="StatusPublikasi (enumeration)" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="nilai">
+          <mxGeometry x="16" y="107" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="nilai-r2" value="Package: Akademik (P08)" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="nilai">
+          <mxGeometry x="16" y="132" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="nilai-r3" value="Menyediakan:" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="nilai">
+          <mxGeometry x="16" y="157" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="nilai-r4" value="Layanan Nilai" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="nilai">
+          <mxGeometry x="16" y="182" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="mhs" value="" style="rounded=0;html=0;fillColor=#E7F5F1;strokeColor=#587387;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="182" width="340" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="mhs-st" value="«component»" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="mhs">
+          <mxGeometry x="12" y="12" width="280" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="mhs-title" value="Pengelola Mahasiswa" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontStyle=1;fontColor=#19344C;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="mhs">
+          <mxGeometry x="10" y="36" width="285" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="mhs-icon" value="" style="rounded=0;html=0;fillColor=#FFFFFF;strokeColor=#19344C;strokeWidth=1.6;" vertex="1" parent="mhs">
+          <mxGeometry x="298" y="17" width="25" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="mhs-tab1" value="" style="rounded=0;html=0;fillColor=#FFFFFF;strokeColor=#19344C;strokeWidth=1.5;" vertex="1" parent="mhs">
+          <mxGeometry x="292" y="23" width="12" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="mhs-tab2" value="" style="rounded=0;html=0;fillColor=#FFFFFF;strokeColor=#19344C;strokeWidth=1.5;" vertex="1" parent="mhs">
+          <mxGeometry x="292" y="35" width="12" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="mhs-line" value="" style="rounded=0;html=0;fillColor=#587387;strokeColor=none;strokeWidth=0;" vertex="1" parent="mhs">
+          <mxGeometry x="0" y="72" width="340" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mhs-r0" value="Isi: Mahasiswa" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="mhs">
+          <mxGeometry x="16" y="82" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="mhs-r1" value="Package: Akademik (P08)" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="mhs">
+          <mxGeometry x="16" y="107" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="mhs-r2" value="Menyediakan:" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="mhs">
+          <mxGeometry x="16" y="132" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="mhs-r3" value="Layanan Mahasiswa" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="mhs">
+          <mxGeometry x="16" y="157" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dep-ui-nilai" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#19344C;strokeWidth=2;startArrow=none;endArrow=open;endFill=0;dashed=1;dashPattern=7 5;exitX=1;exitY=0.874;exitPerimeter=0;entryX=0;entryY=0.874;entryPerimeter=0;" edge="1" parent="1" source="ui" target="nilai">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dep-ui-nilai-label" value="«dependency»" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontStyle=0;fontColor=#19344C;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="365" y="351" width="310" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="dep-ui-mhs" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#19344C;strokeWidth=2;startArrow=none;endArrow=open;endFill=0;dashed=1;dashPattern=7 5;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="ui" target="mhs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="132" />
+              <mxPoint x="1290" y="132" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dep-ui-mhs-label" value="«dependency»" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontStyle=0;fontColor=#19344C;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="390" y="105" width="700" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="req-nilai" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#19344C;strokeWidth=2;startArrow=none;endArrow=none;endFill=0;dashed=0;dashPattern=7 5;exitX=1;exitY=0.469565;exitPerimeter=0;" edge="1" parent="1" source="ui">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="prov-nilai" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#19344C;strokeWidth=2;startArrow=none;endArrow=none;endFill=0;dashed=0;dashPattern=7 5;entryX=0.5;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" target="port-nilai">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="535" y="290" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ball-nilai" value="" style="ellipse;whiteSpace=wrap;html=0;aspect=fixed;fillColor=#FFFFFF;strokeColor=#19344C;strokeWidth=2.5;" vertex="1" parent="1">
+          <mxGeometry x="505" y="275" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="socket-nilai" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#19344C;strokeWidth=2.5;startArrow=none;endArrow=none;endFill=0;dashed=0;dashPattern=7 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520.0" y="310.0" as="sourcePoint" />
+            <mxPoint x="520.0" y="270.0" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="516.1" y="309.62" />
+              <mxPoint x="512.35" y="308.48" />
+              <mxPoint x="508.89" y="306.63" />
+              <mxPoint x="505.86" y="304.14" />
+              <mxPoint x="503.37" y="301.11" />
+              <mxPoint x="501.52" y="297.65" />
+              <mxPoint x="500.38" y="293.9" />
+              <mxPoint x="500.0" y="290.0" />
+              <mxPoint x="500.38" y="286.1" />
+              <mxPoint x="501.52" y="282.35" />
+              <mxPoint x="503.37" y="278.89" />
+              <mxPoint x="505.86" y="275.86" />
+              <mxPoint x="508.89" y="273.37" />
+              <mxPoint x="512.35" y="271.52" />
+              <mxPoint x="516.1" y="270.38" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="port-nilai" value="" style="rounded=0;html=0;fillColor=#FFFFFF;strokeColor=#19344C;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="673" y="283" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="ln-name" value="Layanan Nilai" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#19344C;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="365" y="239" width="310" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ln-op1" value="inputNilai(nilai: int)" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="365" y="310" width="310" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ln-op2" value="publikasikan()" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="365" y="331" width="310" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="req-mhs" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#19344C;strokeWidth=2;startArrow=none;endArrow=none;endFill=0;dashed=0;dashPattern=7 5;exitX=0.5;exitY=1;exitPerimeter=0;" edge="1" parent="1" source="ui">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="724" y="500" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="200" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="prov-mhs" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#19344C;strokeWidth=2;startArrow=none;endArrow=none;endFill=0;dashed=0;dashPattern=7 5;entryX=0.5;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" target="port-mhs">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="759" y="500" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1290" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ball-mhs" value="" style="ellipse;whiteSpace=wrap;html=0;aspect=fixed;fillColor=#FFFFFF;strokeColor=#19344C;strokeWidth=2.5;" vertex="1" parent="1">
+          <mxGeometry x="729" y="485" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="socket-mhs" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#19344C;strokeWidth=2.5;startArrow=none;endArrow=none;endFill=0;dashed=0;dashPattern=7 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="744.0" y="520.0" as="sourcePoint" />
+            <mxPoint x="744.0" y="480.0" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="740.1" y="519.62" />
+              <mxPoint x="736.35" y="518.48" />
+              <mxPoint x="732.89" y="516.63" />
+              <mxPoint x="729.86" y="514.14" />
+              <mxPoint x="727.37" y="511.11" />
+              <mxPoint x="725.52" y="507.65" />
+              <mxPoint x="724.38" y="503.9" />
+              <mxPoint x="724.0" y="500.0" />
+              <mxPoint x="724.38" y="496.1" />
+              <mxPoint x="725.52" y="492.35" />
+              <mxPoint x="727.37" y="488.89" />
+              <mxPoint x="729.86" y="485.86" />
+              <mxPoint x="732.89" y="483.37" />
+              <mxPoint x="736.35" y="481.52" />
+              <mxPoint x="740.1" y="480.38" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="port-mhs" value="" style="rounded=0;html=0;fillColor=#FFFFFF;strokeColor=#19344C;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1283" y="405" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="lm-name" value="Layanan Mahasiswa" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#19344C;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="510" y="450" width="468" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="lm-op1" value="tambah()   ·   ubah()   ·   hapus()" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="510" y="522" width="468" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="note-box" value="" style="rounded=0;html=0;fillColor=#F5F9FA;strokeColor=#587387;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="40" y="590" width="1420" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="note-h" value="Catatan model" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#10675F;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="58" y="601" width="1380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="note-1" value="Bola: provided interface  •  Soket: required interface  •  Pasangan bola–soket: assembly connector  •  Kotak kecil: port" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="58" y="630" width="1380" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="note-2" value="Arah dependency: Antarmuka Hasil Studi → Pengelola Nilai dan Pengelola Mahasiswa (pemakai menuju penyedia)." style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="58" y="655" width="1380" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="note-3" value="KHS adalah keluaran baca data, bukan komponen. Kalender Akademik tetap menjadi keputusan terbuka." style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#19344C;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="58" y="680" width="1380" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
