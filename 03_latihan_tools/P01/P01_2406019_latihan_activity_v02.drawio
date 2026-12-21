@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Diagram">
+    <mxGraphModel page="1" pageWidth="800" pageHeight="610" grid="1" gridSize="10" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Latihan kakas — S-ORI-01" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#243749;fontSize=27;fontStyle=1;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="30" y="16" width="740" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Wildan Sonhajul Mukarom / 2406019 / Informatika A" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#10675F;fontSize=16;fontStyle=0;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="30" y="58" width="740" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Belum divalidasi sebagai model proses" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#243749;fontSize=18;fontStyle=1;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="100" y="90" width="600" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="" style="ellipse;fillColor=#243749;strokeColor=#243749;" vertex="1" parent="1">
+          <mxGeometry x="386" y="148" width="28" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="Buka daftar peralatan" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#dae8fc;strokeColor=#456A97;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="250" y="224" width="300" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Lihat informasi ketersediaan" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#dae8fc;strokeColor=#456A97;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="250" y="350" width="300" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="" style="shape=endState;fillColor=#243749;strokeColor=#243749;" vertex="1" parent="1">
+          <mxGeometry x="386" y="496" width="28" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="" style="edgeStyle=none;html=0;strokeColor=#243749;strokeWidth=1.7;dashed=0;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="176" as="sourcePoint" />
+            <mxPoint x="400" y="224" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" value="" style="edgeStyle=none;html=0;strokeColor=#243749;strokeWidth=1.7;dashed=0;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="276" as="sourcePoint" />
+            <mxPoint x="400" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="11" value="" style="edgeStyle=none;html=0;strokeColor=#243749;strokeWidth=1.7;dashed=0;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="402" as="sourcePoint" />
+            <mxPoint x="400" y="496" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
